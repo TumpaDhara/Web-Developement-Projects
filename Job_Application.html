@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Job application</title>
+    </head>
+    <body>
+        <H1>JOB APPLICATION</H1>
+        <form action="">
+            <label for="username">Name : </label>
+            <input type="text" name="name" id="username" placeholder="Enter your name ...">
+            <br><br>
+            <label for="useremail">Email : </label>
+            <input type="email" name="useremail" id="useremail" placeholder="Enter your email...">
+            <br><br>
+            <label for="phone">Phone No : </label>
+            <input type="number" name="phone" id="phone" placeholder="enter your phone number ...">
+            <br><br>
+            <label for="resume">Resume : </label>
+            <input type="file" name="resumefile" id="resume">
+            <br><br>
+            <label for="counter">Experience(years) : </label>
+            <input type="number" name="counter" id="counter" min="0" max="30">
+            <br><br>
+            <fieldset>
+                <legend>skills</legend>
+                <input type="checkbox" name="html" id="html">
+                <br>
+                <label for="html">HTML</label>
+                <br>
+                <input type="checkbox" name="css" id="css"><br>
+                <label for="css">CSS</label>
+                <br>
+                <input type="checkbox" name="js" id="js"><br>
+                <label for="js">JAVASCRIPT</label>
+            </fieldset>
+            <br>
+            <label for="education">Highest Education : </label>
+            <select name="education" id="education">
+                <option value="Secondary">Secondary</option>
+                <option value="hs">Higher Secondary</option>
+                <option value="diploma">Diploma</option>
+                <option value="ug">Under Graduate</option>
+                <option value="pg">Post Graduate</option>
+            </select>
+            <br><br>
+            <label for="available">Availabilty : </label><br>
+            <input type="radio" name="available" id="fulltime">
+            <label for="fulltime">Full Time</label>
+            <br>
+            <input type="radio" name="available" id="parttime">
+            <label for="parttime">PartTime</label>
+            <br><br>
+            <label for="">Additional Comments : </label><br>
+            <textarea name="addcomment" id="addcomment" cols="30" rows="10" placeholder="Enter your comments..."></textarea>
+            <br>
+            <input type="submit" value="Submit application">
+
+
+        </form>
+    </body>
+</html>
